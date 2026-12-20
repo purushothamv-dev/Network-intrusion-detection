@@ -1,0 +1,27 @@
+Project 014 verification
+Compiler: /usr/bin/gcc
+C99 strict-warning build: PASS
+Test run: All 6 assertions passed.
+Training command: PASS
+Prediction command: PASS (15 observations)
+Evaluation command: PASS
+
+Training output:
+Rows: 2400 | Train: 1920 | Test: 480
+Gaussian Naive Bayes trained successfully.
+Rows evaluated: 480
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1: 1.0000
+Confusion matrix (actual rows, predicted columns)
+                 BENIGN  SUSPICIOUS
+BENIGN               375           0
+SUSPICIOUS             0         105
+
+Prediction sample:
+row,predicted_label,benign_probability,suspicious_probability
+1,SUSPICIOUS,0.00000,1.00000
+2,SUSPICIOUS,0.00000,1.00000
+3,SUSPICIOUS,0.00000,1.00000
+4,SUSPICIOUS,0.00000,1.00000
