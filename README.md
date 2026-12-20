@@ -60,6 +60,6 @@ git init
 git add .
 git commit -m "Add C network intrusion detection ML project"
 git branch -M main
-git remote add origin https://github.com/purushothamv-dev/014-network-intrusion-detection-c.git
+git remote add origin https://github.com/purushothamv-dev/network-intrusion-detection-c.git
 git push -u origin main
 ```
